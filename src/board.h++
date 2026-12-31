@@ -92,7 +92,12 @@ class Board {
 
     void display(void) {
 
+        std::cout << "\n";
+        char rank = '8';
         for(uint8_t i = 0; i < BITBOARD_SIZE; i++) {
+
+            std::cout << rank << "  ";
+            rank--;
             for(uint8_t j = 0; j < BITBOARD_SIZE; j++) {
 
                 auto [type, colour] = this->piece_at({i, j});
@@ -103,6 +108,13 @@ class Board {
             }
             std::cout << "\n";
         }
+        char file = 'a';
+        std::cout << "\n   ";
+        for(uint8_t i = 0; i < BITBOARD_SIZE; i++) {
+            std::cout << file << "  ";
+            file++;
+        }
+        std::cout << "\n\n";
 
         return;
     }

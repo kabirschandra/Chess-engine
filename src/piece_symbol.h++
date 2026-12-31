@@ -43,6 +43,7 @@ namespace PieceSymbol {
                 break;
             } default: {
                 ret.push_back('?');
+                break;
             }
         }
 

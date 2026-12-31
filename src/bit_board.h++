@@ -37,8 +37,14 @@ class BitBoard {
 
     void display(void) {
 
+        std::cout << "\n";
+        char rank = '8';
+
         for(uint8_t row : this->bitBoard) {
-           
+
+            std::cout << rank << "  ";
+            rank--;
+
             for(uint8_t i = 0; i < 8; i++) {
                 uint8_t bit = this->read_bit(row, i);
 
@@ -47,6 +53,13 @@ class BitBoard {
 
             std::cout << "\n";
         }
+        char file = 'a';
+        std::cout << "\n   ";
+        for(uint8_t i = 0; i < BITBOARD_SIZE; i++) {
+            std::cout << file << " ";
+            file++;
+        }
+        std::cout << "\n\n";
 
         return;
     }
